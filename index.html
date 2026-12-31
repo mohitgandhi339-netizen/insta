@@ -12,13 +12,16 @@
     .back { position: absolute; top: 12px; left: 10px; width: 44px; height: 44px; display: grid; place-items: center; padding: 0; background: none; border: 0; border-radius: 50%; color: inherit; }
     select { min-height: 40px; padding: 0 8px; background: #1c1c1e; color: #a7a7ae; border: 0; border-radius: 8px; font: inherit; font-size: 14px; }
     main { flex: 1; display: flex; flex-direction: column; width: 100%; max-width: 400px; margin: 0 auto; padding: 0 20px 24px; }
-    .logo { display: flex; justify-content: center; align-items: center; height: clamp(130px, 24vh, 200px); margin-bottom: 16px; }
-    .logo img { width: clamp(72px, 22vw, 96px); height: clamp(72px, 22vw, 96px); object-fit: contain; }
-    .box { display: flex; align-items: center; min-height: 56px; margin-bottom: 12px; padding: 0 18px; border: 1px solid #48484e; border-radius: 16px; color: #a7a7ae; }
-    .box input, .box textarea { width: 100%; min-width: 0; min-height: 40px; padding: 14px 0; background: transparent; border: 0; outline: 0; color: #f2f2f4; font: inherit; resize: vertical; }
-    .box textarea { min-height: 40px; }
-    .box input::placeholder, .box textarea::placeholder { color: #a7a7ae; opacity: 1; }
-    .box:focus-within { border-color: #8ab8ff; }
+   .logo { display: flex; justify-content: center; align-items: center; height: clamp(130px, 24vh, 200px); margin-bottom: 16px; }
+.logo img { width: clamp(72px, 22vw, 96px); height: clamp(72px, 22vw, 96px); object-fit: contain; }
+
+.box { display: flex; align-items: center; min-height: 48px; margin-bottom: 12px; padding: 0 18px; border: 1px solid #48484e; border-radius: 16px; color: #a7a7ae; }
+
+.box input, .box textarea { width: 100%; min-width: 0; min-height: 40px; padding: 10px 0; background: transparent; border: 0; outline: 0; color: #f2f2f4; font: inherit; resize: vertical; }
+
+.box textarea { min-height: 40px; }
+.box input::placeholder, .box textarea::placeholder { color: #a7a7ae; opacity: 1; }
+.box:focus-within { border-color: #8ab8ff; }
     .button { width: 100%; min-height: 48px; border-radius: 999px; font: inherit; font-weight: 600; }
     .primary { margin-top: 4px; background: #1d6fe8; color: #fff; border: 0; }
     .secondary { margin-top: auto; background: transparent; color: #f2f2f4; border: 1px solid #48484e; }
